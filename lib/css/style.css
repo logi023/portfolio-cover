@@ -875,6 +875,10 @@ button {
   padding-top: 5rem;
   border-top: 1px solid #ddd;
   color: #555;
+
+  p ~ p {
+    margin-top: 1.6rem;
+  }
 }
 
 .work-image-area {
