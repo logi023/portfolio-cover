@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><title>Projects</title>
+<a href="./#projects">목록으로 돌아가기</a>
+<script>
+const id = new URLSearchParams(location.search).get('id');
+location.replace(/^[1-6]$/.test(id) ? './projects/' + id + '/' : './#projects');
+</script></html>

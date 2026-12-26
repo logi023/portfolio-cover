@@ -1,0 +1,187 @@
+/****************************** sub page - 프로젝트 상세 ********************************/
+.project-detail {
+  & {
+    margin: auto;
+    font-family: var(--folio-font);
+    max-width: 1900px;
+    padding: 0 var(--g) 10svh;
+  }
+  header,
+  footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5svh 0;
+  }
+  header a,
+  footer a {
+    border-bottom: 1px solid;
+    padding: 6px 0;
+  }
+  h1 {
+    letter-spacing: -0.075em;
+    font-size: clamp(35px, 6.4vw, 125px);
+    line-height: 1.14;
+    margin: 8svh 0 3svh;
+  }
+  .summary {
+    font-size: clamp(17px, 1.8vw, 30px);
+    letter-spacing: -0.045em;
+    line-height: 1.65;
+    max-width: 36em;
+    color: #44525a;
+  }
+  .cover {
+    margin: 7svh 0 8svh;
+    aspect-ratio: auto;
+  }
+  .cover img {
+    height: auto;
+    object-fit: contain;
+  }
+  .status {
+    margin-top: 1em;
+    font-weight: 600;
+    color: var(--body);
+  }
+  .case-copy + .case-copy {
+    margin-top: 2em;
+  }
+  .case-copy p {
+    max-width: 35em;
+  }
+  dl,
+  section {
+    max-width: 1170px;
+    margin: 0 auto;
+  }
+  dl > div,
+  section {
+    border-top: 1px solid var(--rule);
+    padding: 2em 0;
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    font-size: clamp(17px, 1.54vw, 25px);
+    line-height: 1.65;
+    letter-spacing: -0.035em;
+  }
+  dt,
+  h2 {
+    font-weight: 600;
+    font-size: inherit;
+    line-height: inherit;
+    letter-spacing: inherit;
+  }
+  dd,
+  p {
+    color: var(--body);
+  }
+  h3 {
+    font-size: 1.16em;
+    margin-bottom: 0.6em;
+    letter-spacing: -0.05em;
+  }
+  ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  li + li {
+    margin-top: 0.5em;
+  }
+  .screens {
+    display: flex;
+    gap: 20px;
+    align-items: start;
+  }
+  .screens img {
+    width: 100%;
+  }
+  .screens figure:first-child {
+    flex: 3;
+  }
+  .screens figure:last-child {
+    flex: 1;
+  }
+  footer {
+    border-top: 1px solid var(--rule);
+    margin-top: 9svh;
+  }
+  @media (max-width: 720px) {
+    dl > div,
+    section {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 1.35em 0;
+    }
+    .cover {
+      margin-block: 5svh;
+    }
+    h1 {
+      margin-top: 4svh;
+    }
+  }
+
+  .study {
+    margin: clamp(64px, 8vw, 146px) auto 0;
+    max-width: 1440px;
+  }
+  .study img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .study-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(16px, 2vw, 36px);
+  }
+  .study figcaption {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    max-width: 1170px;
+    margin: clamp(28px, 3.4vw, 60px) auto 0;
+    font-size: clamp(17px, 1.54vw, 25px);
+    line-height: 1.65;
+    letter-spacing: -0.035em;
+  }
+  .study figcaption p {
+    max-width: 35em;
+  }
+  .study .eyebrow {
+    color: var(--body);
+    padding-top: 0.4em;
+  }
+  @media (max-width: 720px) {
+    .study-pair,
+    .study figcaption {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .study .eyebrow {
+      font-size: 12px;
+    }
+    .study figcaption {
+      margin-top: 24px;
+    }
+    .study h3 {
+      margin-bottom: 8px;
+    }
+  }
+  h1,
+  .summary,
+  dd,
+  .case-copy {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  .summary,
+  dd,
+  .case-copy p {
+    white-space: pre-line;
+  }
+  section > a {
+    justify-self: start;
+    border-bottom: 1px solid;
+  }
+}

@@ -1,0 +1,9 @@
+:HL["/portfolio-cover/fonts/PretendardVariable.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/portfolio-cover/lib/css/common.css","style"]
+:HL["/portfolio-cover/lib/css/main.css","style"]
+:HL["/portfolio-cover/lib/css/sub.css","style"]
+:HL["/portfolio-cover/covers/4.webp","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"3","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"projects","h":96,"c":"$Q2"}]]
+0:{"b":"xW8Wqn1QzXGE0-7brOEYy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
