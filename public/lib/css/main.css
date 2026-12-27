@@ -290,6 +290,14 @@ h2 {
   align-items: center;
   padding: 0 var(--g);
 }
+.skills.is-fixed {
+  position: fixed;
+  inset: 0 0 auto;
+  pointer-events: none;
+}
+.skills.is-fixed #skills2 {
+  will-change: opacity;
+}
 .skill {
   opacity: 0;
   transform: translateY(24px);
