@@ -805,7 +805,7 @@ h2 {
     padding-bottom: 6svh;
   }
   .about-desc-wrap {
-    min-height: max(132svh, 740px);
+    min-height: max(176svh, 850px);
   }
   .about-desc h3 {
     font-size: clamp(23px, min(6.9vw, 4svh), 36px);
